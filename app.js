@@ -1,6 +1,3 @@
-// ==========================================
-// 1. ตั้งค่าการเชื่อมต่อ Supabase
-// ==========================================
 const SUPABASE_URL = 'https://ikrvhnvbjvdymtsfdssh.supabase.co';
 const SUPABASE_ANON_KEY = 'sb_publishable_gXh587cY4nR7gFRjbNnbKw_ASQgqDnY';
 var supabaseClient = null;
@@ -155,6 +152,10 @@ async function loadLeaderboard() {
     });
 }
 
+function setLeaderboardStatus(message) {
+    const statusEl = document.getElementById('leaderboard-status');
+    if (statusEl) statusEl.textContent = message;
+}
 function setLeaderboardStatus(message) {
     const statusEl = document.getElementById('leaderboard-status');
     if (statusEl) statusEl.textContent = message;
