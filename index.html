@@ -32,6 +32,15 @@
       text-align: center;
     }
 
+    .title {
+      position: absolute;
+      top: 10%;
+      left: 50%;
+      transform: translate(-50%, -50%);
+      text-align: center;
+      z-index: 2;
+    }
+
     h1 {
       font-size: 80px;
     }
@@ -51,23 +60,42 @@
       left: 50%;
       transform: translate(-50%, -50%);
     }
+
+    .leaderboard-panel {
+      position: fixed;
+      top: 16px;
+      left: 16px;
+      z-index: 2;
+      max-width: 340px;
+      padding: 12px 16px;
+      color: white;
+      background: rgba(0, 0, 0, 0.65);
+      border-radius: 8px;
+    }
+
+    .leaderboard-panel h3 {
+      margin: 0 0 8px;
+    }
+
+    #leaderboard {
+      margin: 0;
+      padding-left: 24px;
+    }
   </style>
 </head>
 
 <body onload="change_pic()">
   <img alt="full screen background image" src="backPopfish.jpg" id="full-screen-background-image">
-  <!-- โหลด Supabase JS Client -->
-  <script src="https://jsdelivr.net"></script>
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
 
-  <!-- ตัวอย่างจุดแสดงผลในหน้าเว็บ -->
-  <div>คะแนนของคุณ: <span id="my-score">0</span></div>
-  <button id="click-btn">คลิกเพิ่มคะแนน!</button>
-  <div style="position: absolute; top: 10%; left: 10%; transform: translate(-50%, -50%); text-align: center;"></div>
+  <section class="leaderboard-panel">
     <h3>ตารางคะแนน (Leaderboard)</h3>
-  </div>
-  <ul id="leaderboard"></ul>
-  <div style="position: absolute; top: 10%; left: 50%; transform: translate(-50%, -50%); text-align: center;">
-    <div Align="center">
+    <p id="leaderboard-status" role="status">กำลังโหลด...</p>
+    <ul id="leaderboard"></ul>
+  </section>
+
+  <div class="title">
+    <div align="center">
       <h1>Popfish</h1>
       <h2 id="point">0</h2>
     </div>
