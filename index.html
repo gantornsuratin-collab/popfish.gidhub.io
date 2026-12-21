@@ -35,7 +35,8 @@
     h1 {
       font-size: 80px;
     }
-    h2{
+
+    h2 {
       font-size: 60px;
     }
 
@@ -55,6 +56,16 @@
 
 <body onload="change_pic()">
   <img alt="full screen background image" src="backPopfish.jpg" id="full-screen-background-image">
+  <!-- โหลด Supabase JS Client -->
+  <script src="https://jsdelivr.net"></script>
+
+  <!-- ตัวอย่างจุดแสดงผลในหน้าเว็บ -->
+  <div>คะแนนของคุณ: <span id="my-score">0</span></div>
+  <button id="click-btn">คลิกเพิ่มคะแนน!</button>
+  <div style="position: absolute; top: 10%; left: 10%; transform: translate(-50%, -50%); text-align: center;"></div>
+    <h3>ตารางคะแนน (Leaderboard)</h3>
+  </div>
+  <ul id="leaderboard"></ul>
   <div style="position: absolute; top: 10%; left: 50%; transform: translate(-50%, -50%); text-align: center;">
     <div Align="center">
       <h1>Popfish</h1>
