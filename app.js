@@ -1,8 +1,8 @@
 // ==========================================
 // 1. ตั้งค่าการเชื่อมต่อ Supabase
 // ==========================================
-const SUPABASE_URL = 'https://YOUR_PROJECT_ID.supabase.co';
-const SUPABASE_ANON_KEY = 'YOUR_PUBLIC_ANON_KEY';
+const SUPABASE_URL = 'https://gantornsuratin-collab.github.io/popfish.gidhub.io/';
+const SUPABASE_ANON_KEY = '1849902297197';
 var supabaseClient = null;
 
 // ==========================================
