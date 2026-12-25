@@ -91,7 +91,7 @@ function pop() {
 }
 
 function change_pic() {
-    document.getElementById('pic').src = normalImage;
+    document.getElementById('pic').src = clickedImage;
 }
 
 // ==========================================
